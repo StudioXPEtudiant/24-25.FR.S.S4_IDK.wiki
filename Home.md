@@ -1,8 +1,8 @@
-Welcome to the 24-25.FR.S.S4_IDK wiki!
+Welcome to the IDK!
 
-# Tritre gros
+# IDK
 
-## titre plus petit
+## Jeu d'énigme
 
 ### titre encore plus petit
 
