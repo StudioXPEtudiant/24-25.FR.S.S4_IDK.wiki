@@ -13,6 +13,7 @@ Welcome to the IDK!
 1ère Personne : 
 * Contrôle de la caméra 
 * Jeu de lumière
+
 Personnage : 
 * Interaction objet
 * Déplacement classique
