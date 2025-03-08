@@ -10,8 +10,14 @@ Welcome to the IDK!
 
 *gras* **italique** ***gras italique***
 
-* liste
-* lites
+1ère Personne : 
+* Contrôle de la caméra 
+* Jeu de lumière
+Personnage : 
+* Interaction objet
+* Déplacement classique
+
+
 
 1. liste
 2. liste
