@@ -1,4 +1,4 @@
-# Enigme 1 👍 :  
+# Enigme 1 🗝️ :  
 
 ## S'échapper du cachot
 
@@ -15,3 +15,9 @@ Cette 1ère énigme t'apprendra l'une des mécaniques principales qui te servira
 ### Code à réaliser à l'aide d'un calcul 
 
 Les valeurs des différents signes seront marqués dans la salle le joueur devra faire attention aux détails afin de percer les mystères de cette salle 
+
+# Enigme 3 🎏 
+
+## Drapeau à récupérer pour passer à la suite
+
+Le drapeau, l'une des mécaniques principales sera introduite dans ce niveau avec la dernière mécanique majeure, l'accroupissement du personnage qui permettra de récupérer le drapeau 
