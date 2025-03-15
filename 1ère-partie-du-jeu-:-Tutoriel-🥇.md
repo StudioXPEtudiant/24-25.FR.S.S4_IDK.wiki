@@ -1,4 +1,4 @@
-# Enigme 1 : 
+# Enigme 1 👍 :  
 
 ## S'échapper du cachot
 
@@ -8,7 +8,7 @@ Les clés de la porte se trouvent face à ta cellule tu dois les récupérer à 
 
 Cette 1ère énigme t'apprendra l'une des mécaniques principales qui te servira à t'échapper de ce bastion
 
-# Enigme 2 : 
+# Enigme 2 🔢 :
 
 ## Calcul pour sortir de la salle des cachots 
 
