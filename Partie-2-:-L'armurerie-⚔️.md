@@ -9,3 +9,5 @@ Afin de t'échapper de cette salle il faudra observer les symboles inscrits indi
 ## Tu dois rendre les armes aux défunts
 
 Dans cette 2ème salle de l'armurerie, il faudra remettre les épées au socle correspondant aux prédécesseurs de celle-ci 
+
+#On a pas d'idée donc tu sortiras pas de là
