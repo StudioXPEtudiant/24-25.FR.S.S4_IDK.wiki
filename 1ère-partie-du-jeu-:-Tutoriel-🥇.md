@@ -16,7 +16,7 @@ Cette 1ère énigme t'apprendra l'une des mécaniques principales qui te servira
 
 Les valeurs des différents signes seront marqués dans la salle le joueur devra faire attention aux détails afin de percer les mystères de cette salle 
 
-# Enigme 3 🎏 
+# Enigme 3 🏴 : 
 
 ## Drapeau à récupérer pour passer à la suite
 
