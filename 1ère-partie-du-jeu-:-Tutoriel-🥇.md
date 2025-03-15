@@ -20,4 +20,4 @@ Les valeurs des différents signes seront marqués dans la salle le joueur devra
 
 ## Drapeau à récupérer pour passer à la suite
 
-Le drapeau, l'une des mécaniques principales sera introduite dans ce niveau avec la dernière mécanique majeure, l'accroupissement du personnage qui permettra de récupérer le drapeau 
+Le drapeau, l'une des mécaniques principales sera introduite dans ce niveau avec la dernière mécanique majeure, l'accroupissement du personnage qui permettra de récupérer le drapeau et de le placer au bon emplacement afin d'ouvrir la porte 
